@@ -29,3 +29,22 @@ HTML + CSS 3D transforms + Canvas 2D (partikel & kelopak) + SVG (watak, istana, 
 - **Muzik**: skor ambien yang dijana kod (Web Audio), bukan rakaman muzik sebenar.
 - **Data majlis** (nama, tarikh, lokasi, ibu bapa, ucapan contoh): rekaan semata-mata.
 - **RSVP & ucapan**: disimpan dalam pelayar sahaja.
+
+---
+
+# Tema 2: Glasshouse 3D (Motion Video)
+
+Buka `prototype/glasshouse.html` (perlu `vendor/three-r147-bundle.js` dalam folder yang sama).
+
+**Teknologi:** Three.js r147 (WebGL, disimpan setempat dalam `vendor/`, lesen MIT) + UnrealBloom + ACES tone mapping. Dunia 3D sebenar dibina secara prosedur: rumah kaca gaya Victoria (rangka besi, bumbung lengkung kaca, kipas cahaya), lorong, 96 kerusi, pelamin dengan gerbang bunga, wisteria tergantung, candelier, lampu tali, pokok palma, taman luar dengan tanglung dan kunang-kunang, langit senja dan bulan.
+
+**Pengalaman "filem":**
+1. Skrin mula: kamera dron mengelilingi rumah kaca, butang "Mainkan Jemputan".
+2. Filem 46 saat dengan kamera berskrip: dron mendekat → pintu kaca terbuka → dolly menyusuri lorong → orbit pengantin di pelamin → crane ke bumbung kaca → berhenti di pelamin. Bar letterbox, tajuk sinematik, butang main/jeda, garis masa boleh diseret, "Langkau".
+3. Mod jemputan: panel kaca kabur (Butiran + countdown + Google Maps / RSVP / Ucapan); seret skrin untuk memusing kamera.
+4. Penutup (18 saat): pasangan berjalan dari pelamin keluar ke taman, kamera mengikut dari belakang, cahaya emas memenuhi skrin, ucapan terima kasih.
+
+Parameter ujian: `?t=28` (lompat ke saat tertentu), `?mode=invite`, `?mode=finale`, `&pause`.
+Butang HD/LITE menukar kualiti (bloom & resolusi) untuk telefon perlahan.
+
+**Placeholder:** pengantin ialah ilustrasi 2D pada papan (billboard) dalam dunia 3D, bukan model 3D. Bunga ialah sfera ringkas berinstans. Seni bina rumah kaca dibina daripada bentuk asas, bukan model GLTF. Muzik dijana kod.
