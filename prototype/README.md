@@ -36,7 +36,7 @@ HTML + CSS 3D transforms + Canvas 2D (partikel & kelopak) + SVG (watak, istana, 
 
 Buka `prototype/glasshouse.html` (perlu `vendor/three-r147-bundle.js` dalam folder yang sama).
 
-**Teknologi:** Three.js r147 (WebGL, disimpan setempat dalam `vendor/`, lesen MIT) + UnrealBloom + ACES tone mapping. Dunia 3D sebenar dibina secara prosedur: rumah kaca gaya Victoria (rangka besi, bumbung lengkung kaca, kipas cahaya), lorong, 96 kerusi, pelamin dengan gerbang bunga, wisteria tergantung, candelier, lampu tali, pokok palma, taman luar dengan tanglung dan kunang-kunang, langit senja dan bulan.
+**Teknologi:** Three.js r147 (WebGL, disimpan setempat dalam `vendor/`, lesen MIT) + UnrealBloom + ACES tone mapping. Dunia 3D sebenar dibina secara prosedur: rumah kaca gaya Victoria (rangka besi, bumbung lengkung kaca, kipas cahaya), lorong, 72 kerusi, pelamin dengan gerbang bunga, wisteria tergantung, candelier, lampu tali, pokok palma, taman luar dengan tanglung dan kunang-kunang, langit senja dan bulan.
 
 **Pengalaman "filem":**
 1. Skrin mula: kamera dron mengelilingi rumah kaca, butang "Mainkan Jemputan".
